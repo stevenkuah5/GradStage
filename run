@@ -1,0 +1,5 @@
+git init
+git add .
+git commit -m "Initial GradStage release"
+git remote add origin https://github.com/stevenkuah5/GradStage.git
+git push -u origin main
